@@ -3,7 +3,7 @@
   "version": "0.1.2",
   "description": "A utility to build and pack docusaurus plugins",
   "author": "Joshua Chen <sidachen2003@gmail.com> (https://joshcena.com/)",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "homepage": "https://github.com/jc-verse/docusaurus-plugin-utils#docusaurus-plugin-utils",
   "bugs": {
     "url": "https://github.com/jc-verse/docusaurus-plugin-utils/issues",
